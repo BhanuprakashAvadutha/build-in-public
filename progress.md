@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 5 part 1 done (files, json, pathlib exists) · next: csv, datetime, then exceptions
+Current: Block 0 · day 5 done (files, json, pathlib, csv, datetime) · next: exceptions (raise, catch, custom errors)
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: 30-min mixed review (counting, files/json, pathlib, list-of-dicts) → csv + datetime
+Next session starts with: building-block drills (for, if, dict) → 30-min mixed review → exceptions
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
@@ -28,7 +28,7 @@ Next session starts with: 30-min mixed review (counting, files/json, pathlib, li
 | Types, strings, lists, dicts, sets, tuples | L3 | types ✅ L2 gate 2026-11-16 (str/int/float/bool, conversion direction, / vs //) · lists & dicts ✅ L2 gate 2026-11-16 (indexing, -1/len-1, append, add/replace key, IndexError vs KeyError, nested response["choices"][0]["message"]["content"]) · tuples, sets, set comps, string methods (strip/lower/replace/startswith/split/join/slicing) ✅ L2 gate 2026-11-20 (Day 2b) · L3 gate pending (combined rows 1–3) |
 | Control flow, comprehensions, generators | L3 | for/if/elif/else, nested if, counters, indentation ✅ L2 gate 2026-11-17 · list comprehensions ✅ L2 gate 2026-11-17 · while, break/continue, range, enumerate, zip, dict comps, generators (yield + genexpr) ✅ L2 gate 2026-11-19 (Day 3c) · set comps ✅ (Day 2b) · L3 gate pending (combined rows 1–3) |
 | Functions, args/kwargs, scope, closures, decorators | L3 | functions: def, parameter vs argument, return vs print, None, scope ✅ L2 gate 2026-11-17 · defaults, keyword args, *args, **kwargs, local vs outer scope, closures, decorators ✅ L2 gate 2026-11-18 (Day 4b) · L3 gate pending (combined rows 1–3) |
-| Files, `pathlib`, `json`, `csv`, `datetime` | L3 | open w/a/r, with, newline, json.dump/load, load→update→save memory ✅ L2 2026-11-25 (teach-back assisted: "w" safe because loaded first) · pathlib Path().exists() guard (exists→load else {}) ✅ L2 2026-11-25 · csv, datetime todo |
+| Files, `pathlib`, `json`, `csv`, `datetime` | L3 | open w/a/r, with, newline, json.dump/load, load→update→save memory ✅ L2 2026-11-25 (teach-back assisted: "w" safe because loaded first) · pathlib Path().exists() guard (exists→load else {}) ✅ L2 2026-11-25 · csv writer/reader, values come back str → int() ✅ L2 2026-11-26 · txt vs json vs csv compared ✓ (fixed: memory → json not txt) · datetime.now + strftime, timestamped append log ✅ L2 2026-11-26 · row 4 all L2, L3 gate pending |
 | Exceptions: raise, catch, custom errors | L3 | try/except taught · custom todo |
 | Modules, packages, `venv`, pip, `pyproject.toml` | L3 | imports taught · rest todo |
 | Type hints, dataclasses | L2 | todo |
