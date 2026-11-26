@@ -239,7 +239,7 @@ with open("counts.json", "r") as f:
 counts = {"ravi": 6, "anu": 2}
 
 rows = [["user", "count"]]          # header row first
-for name in counts:                 # name = "ravi", then "anu"
+# [broken] for name in counts:                 # name = "ravi", then "anu"
 # [broken]     rows.append([name, ____])       # the number for this name   # blank → counts[name] (see below)
 
 print(rows)
