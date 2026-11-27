@@ -1,7 +1,8 @@
 # LOG
 One line per day, newest first: `date · block · what I built · what broke · commit`
 
-- 2026-11-26 · Block 0 · review users.json memory (found root cause: dict basics) + dict drill, txt vs json vs csv, csv writer/reader, datetime/strftime, timestamped agent log · broke: json.dump in the LOAD else → None; changed the wrong else; "" instead of " " in the log line · (this commit)
+- 2026-11-27 · Block 0 · building-block drills + mixed review (csv + strings + counting) + exceptions: try/except, raise, as e, matching error types, edge testing (book_ticket) · broke: raise TypeError but except ValueError → crash; >= 10 blocked 10 seats; used a counting dict for a sum · (this commit)
+- 2026-11-26 · Block 0 · review users.json memory (found root cause: dict basics) + dict drill, txt vs json vs csv, csv writer/reader, datetime/strftime, timestamped agent log · broke: json.dump in the LOAD else → None; changed the wrong else; "" instead of " " in the log line · 88a8f61
 - 2026-11-25 · Block 0 · review (counting, batches generator, trace) + files w/a/r, json dump/load, pathlib exists-guard, BUILD tool_tracker (load→update→save agent memory, 3 tests ✓) · broke: open() above the exists check; call[ok] without quotes; json.load used to save · 1f9dbb4
 - 2026-11-22 · Block 0 · reviews: counting pattern (worked example → count_tools), @timer decorator (4 tries), indentation practice (9-line labels) · broke: timer "- 1" gave right answer by accident; else labelled at wrong level · abf9dff
 - 2026-11-20 · Block 0 · reviews (spaced repetition) + tuples, sets, set comps, string methods (row 1 L2; rows 1–3 all L2) · broke: replace("TOOL: ") kept ': '; initials joined before splitting · 6f0e6c2
