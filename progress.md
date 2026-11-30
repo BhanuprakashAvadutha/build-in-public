@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 6 done (exceptions part 1) · next: tiny class intro → custom errors → safe_report build
+Current: Block 0 · day 7 done (custom errors + safe_report build; rows 1–5 all L2) · next: modules, venv, pip, os.environ
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: building-block drills (for, if, dict, L0-after-block) → 30-min mixed review → classes intro + custom errors
+Next session starts with: building-block drills → 30-min mixed review → modules/venv/pip (split safe_report into files)
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
@@ -29,7 +29,7 @@ Next session starts with: building-block drills (for, if, dict, L0-after-block) 
 | Control flow, comprehensions, generators | L3 | for/if/elif/else, nested if, counters, indentation ✅ L2 gate 2026-11-17 · list comprehensions ✅ L2 gate 2026-11-17 · while, break/continue, range, enumerate, zip, dict comps, generators (yield + genexpr) ✅ L2 gate 2026-11-19 (Day 3c) · set comps ✅ (Day 2b) · L3 gate pending (combined rows 1–3) |
 | Functions, args/kwargs, scope, closures, decorators | L3 | functions: def, parameter vs argument, return vs print, None, scope ✅ L2 gate 2026-11-17 · defaults, keyword args, *args, **kwargs, local vs outer scope, closures, decorators ✅ L2 gate 2026-11-18 (Day 4b) · L3 gate pending (combined rows 1–3) |
 | Files, `pathlib`, `json`, `csv`, `datetime` | L3 | open w/a/r, with, newline, json.dump/load, load→update→save memory ✅ L2 2026-11-25 (teach-back assisted: "w" safe because loaded first) · pathlib Path().exists() guard (exists→load else {}) ✅ L2 2026-11-25 · csv writer/reader, values come back str → int() ✅ L2 2026-11-26 · txt vs json vs csv compared ✓ (fixed: memory → json not txt) · datetime.now + strftime, timestamped append log ✅ L2 2026-11-26 · row 4 all L2, L3 gate pending |
-| Exceptions: raise, catch, custom errors | L3 | try/except ValueError, loop survives bad data, except-only-matching-type, raise in tool / catch in caller, as e, ValueError vs TypeError, edge testing ✅ L2 2026-11-27 · custom errors todo (needs tiny class intro) |
+| Exceptions: raise, catch, custom errors | L3 | try/except ValueError, loop survives bad data, except-only-matching-type, raise in tool / catch in caller, as e, ValueError vs TypeError, edge testing ✅ L2 2026-11-27 · custom errors class X(Exception): pass, multiple except blocks, different actions per error ✅ L2 2026-11-30 · row 5 all L2, L3 gate pending |
 | Modules, packages, `venv`, pip, `pyproject.toml` | L3 | imports taught · rest todo |
 | Type hints, dataclasses | L2 | todo |
 | `re`, `collections`, `itertools`, `functools` | L2 | todo |
