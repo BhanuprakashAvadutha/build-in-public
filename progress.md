@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 7 done (custom errors + safe_report build; rows 1–5 all L2) · next: modules, venv, pip, os.environ
+Current: Block 0 · day 8 done (modules + venv/pip + httpx site checker, in VS Code) · next: os.environ + .env, pyproject.toml
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: building-block drills → 30-min mixed review → modules/venv/pip (split safe_report into files)
+Next session starts with: building-block drills → 30-min mixed review (modules + venv due +1) → os.environ + .env
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
@@ -30,10 +30,10 @@ Next session starts with: building-block drills → 30-min mixed review → modu
 | Functions, args/kwargs, scope, closures, decorators | L3 | functions: def, parameter vs argument, return vs print, None, scope ✅ L2 gate 2026-11-17 · defaults, keyword args, *args, **kwargs, local vs outer scope, closures, decorators ✅ L2 gate 2026-11-18 (Day 4b) · L3 gate pending (combined rows 1–3) |
 | Files, `pathlib`, `json`, `csv`, `datetime` | L3 | open w/a/r, with, newline, json.dump/load, load→update→save memory ✅ L2 2026-11-25 (teach-back assisted: "w" safe because loaded first) · pathlib Path().exists() guard (exists→load else {}) ✅ L2 2026-11-25 · csv writer/reader, values come back str → int() ✅ L2 2026-11-26 · txt vs json vs csv compared ✓ (fixed: memory → json not txt) · datetime.now + strftime, timestamped append log ✅ L2 2026-11-26 · row 4 all L2, L3 gate pending |
 | Exceptions: raise, catch, custom errors | L3 | try/except ValueError, loop survives bad data, except-only-matching-type, raise in tool / catch in caller, as e, ValueError vs TypeError, edge testing ✅ L2 2026-11-27 · custom errors class X(Exception): pass, multiple except blocks, different actions per error ✅ L2 2026-11-30 · row 5 all L2, L3 gate pending |
-| Modules, packages, `venv`, pip, `pyproject.toml` | L3 | imports taught · rest todo |
+| Modules, packages, `venv`, pip, `pyproject.toml` | L3 | modules: import x vs from x import a, names-must-be-imported, multi-file app ✅ L2 2026-12-01 · venv build/activate/deactivate, pip install/list, freeze > requirements.txt, install -r rebuild, .venv gitignored ✅ L2 2026-12-01 (gate: 3 rebuild commands from memory) · pyproject.toml todo |
 | Type hints, dataclasses | L2 | todo |
 | `re`, `collections`, `itertools`, `functools` | L2 | todo |
-| HTTP with `httpx`, JSON APIs, pagination, caching | L3 | `requests` taught · rest todo |
+| HTTP with `httpx`, JSON APIs, pagination, caching | L3 | `requests` taught · httpx.get, status codes 2xx/4xx/5xx, catch httpx.ConnectError ✅ L1–2 2026-12-01 · JSON APIs, pagination, caching todo |
 | `logging` | L2 | todo |
 | `asyncio` basics | L2 | todo |
 | Debugging: `pdb`, tracebacks | L3 | todo |
