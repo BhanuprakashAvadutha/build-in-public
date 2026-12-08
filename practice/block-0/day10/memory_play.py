@@ -31,8 +31,6 @@ print(raw)
 print(type(raw))
 
 
-import pathlib
 
-Path(memory.json).exists()
 
 
