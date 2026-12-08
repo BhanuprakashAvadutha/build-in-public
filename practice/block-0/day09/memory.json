@@ -1,0 +1,1 @@
+{"https://www.python.org": 200, "https://httpbin.org/status/404": 404, "https://example.com/fake": 404, "https://this-site-does-not-exist-xyz123.com": "down"}
