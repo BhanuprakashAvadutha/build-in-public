@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 9 done (agent memory review + os.environ/.env) · next: finish pathlib (mkdir, read/write_text, name/suffix/parent, glob), then pyproject.toml
+Current: Block 0 · day 12 done (relearn of Days 8–9 complete: httpx, pathlib, agent memory, os.environ/.env — all L2, see day10–12) · next: pyproject.toml / installable package
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: building-block drills → 30-min mixed review (os.environ/.env +1, pathlib) → finish pathlib
+Next session starts with: name drill #3 (cold) → 30-min mixed review → pyproject.toml
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
@@ -31,6 +31,7 @@ Next session starts with: building-block drills → 30-min mixed review (os.envi
 | Files, `pathlib`, `json`, `csv`, `datetime` | L3 | open w/a/r, with, newline, json.dump/load, load→update→save memory ✅ L2 2026-11-25 (teach-back assisted: "w" safe because loaded first) · pathlib Path().exists() guard (exists→load else {}) ✅ L2 2026-11-25 · csv writer/reader, values come back str → int() ✅ L2 2026-11-26 · txt vs json vs csv compared ✓ (fixed: memory → json not txt) · datetime.now + strftime, timestamped append log ✅ L2 2026-11-26 · row 4 all L2, L3 gate pending · pathlib RELEARN 2026-12-08 ✅ L2: relative vs absolute (cwd), exists() = one exact address, Path(__file__).parent, / join, mkdir(exist_ok) folder vs write_text/read_text file, glob, .name (day10/path_play.py, notes_play.py) |
 | Exceptions: raise, catch, custom errors | L3 | try/except ValueError, loop survives bad data, except-only-matching-type, raise in tool / catch in caller, as e, ValueError vs TypeError, edge testing ✅ L2 2026-11-27 · custom errors class X(Exception): pass, multiple except blocks, different actions per error ✅ L2 2026-11-30 · row 5 all L2, L3 gate pending |
 | Modules, packages, `venv`, pip, `pyproject.toml` | L3 | modules: import x vs from x import a, names-must-be-imported, multi-file app ✅ L2 2026-12-01 · venv build/activate/deactivate, pip install/list, freeze > requirements.txt, install -r rebuild, .venv gitignored ✅ L2 2026-12-01 (gate: 3 rebuild commands from memory) · os.environ, .get default vs raise, .env + python-dotenv, .gitignore lock, .env.example ✅ L2 2026-12-02 · pyproject.toml todo |
+| Config & secrets: `os.environ`, `.env`, `load_dotenv`, `.gitignore`, `.env.example` | L3 | RELEARN 2026-12-09 ✅ L2: 3 things (file on disk / dict in running program / copier), built own my_load_env (open+split+os.environ[k]=v), load → get_setting raises ConfigError → caller try/except (day12/settings.py), never print secrets, git check-ignore, .env.example. Teach-back slip: thinks os.environ is empty until load_dotenv (it always has Windows settings) |
 | Type hints, dataclasses | L2 | todo |
 | `re`, `collections`, `itertools`, `functools` | L2 | todo |
 | HTTP with `httpx`, JSON APIs, pagination, caching | L3 | `requests` taught · httpx.get, status codes 2xx/4xx/5xx, catch httpx.ConnectError ✅ L1–2 2026-12-01 · RELEARN 2026-12-08: 404/500 = normal reply vs ConnectError = no reply, r.text (str) vs r.json() (dict), check_site tool returns code/"down" (day10/check_site.py) ✅ L2 · JSON APIs depth, pagination, caching todo |
