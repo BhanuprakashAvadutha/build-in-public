@@ -9,10 +9,10 @@ Next session starts with: name drill #3 (cold) → 30-min mixed review → pypro
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
 |---|---|---|---|---|---|
-| 0 Python for engineering | in progress (placement) | core taught Aug 2026, gate pending | — | 4 CLIs → package → deployed URL | — |
+| 0 Python for engineering | in progress — 7/14 topics L2 | L2 (L3 gate at end) | practice/block-0 day02–day12 | 4 CLIs → package → deployed URL | target ~22 Dec 2026 (full list, learner decision 12-09) |
 | P Publishing spine | started | — | repo scaffolded 2026-11-16, pushed to GitHub 2026-11-17 | `build-in-public` | — |
 | 1 Working software | partly covered (Git) | Git conflicts done Aug 2026 | — | tested, containerised repo, green CI | — |
-| 2 LLM apps + tool calling | not started | 1 API call | — | Project 1 live | target 15 Dec – 4 Jan |
+| 2 LLM apps + tool calling | not started | 1 API call | — | Project 1 live | target ~early Jan 2027 (moved from 15 Dec) |
 | 3 ML literacy | content covered | L2 mostly; P/R Guided | fraud_detection_pipeline (Aug 31) | metric report + pushed repo | — |
 | 4 NN literacy | partly covered | GD + backprop Guided; tokens 5/10 | — | LoRA vs prompt post | — |
 | 5 RAG | not started | — | — | Project 2 live | target Feb |

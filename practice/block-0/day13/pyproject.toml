@@ -1,0 +1,6 @@
+[project]
+name = "my-tools"
+version = "0.1.0"
+
+[tool.setuptools]
+packages = ["my_tools"]

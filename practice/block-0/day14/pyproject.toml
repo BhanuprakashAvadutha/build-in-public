@@ -1,0 +1,6 @@
+[project]
+name = "the_kill"
+version = "0.1.0"
+
+[tools.setuptools]
+packages = ["agent-kit"]
