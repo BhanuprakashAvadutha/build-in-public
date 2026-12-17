@@ -9,7 +9,7 @@ Next session starts with: name drill #3 (cold) → 30-min mixed review → pypro
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
 |---|---|---|---|---|---|
-| 0 Python for engineering | in progress — 7/14 topics L2 | L2 (L3 gate at end) | practice/block-0 day02–day12 | 4 CLIs → package → deployed URL | target ~22 Dec 2026 (full list, learner decision 12-09) |
+| 0 Python for engineering | in progress — 8/14 topics L2 | L2 (L3 gate at end) | practice/block-0 day02–day12 | 4 CLIs → package → deployed URL | target ~22 Dec 2026 (full list, learner decision 12-09) |
 | P Publishing spine | started | — | repo scaffolded 2026-11-16, pushed to GitHub 2026-11-17 | `build-in-public` | — |
 | 1 Working software | partly covered (Git) | Git conflicts done Aug 2026 | — | tested, containerised repo, green CI | — |
 | 2 LLM apps + tool calling | not started | 1 API call | — | Project 1 live | target ~early Jan 2027 (moved from 15 Dec) |
@@ -38,4 +38,4 @@ Next session starts with: name drill #3 (cold) → 30-min mixed review → pypro
 | `logging` | L2 | todo |
 | `asyncio` basics | L2 | todo |
 | Debugging: `pdb`, tracebacks | L3 | todo |
-| First pytest | L2 | todo |
+| First pytest | L2 | ✅ L2 2026-12-17: assert, test_ naming, run command from memory, 5 tests for good_jobs + blank-file cheap_calls with 4 tests; exact-edge test proven to fail when <= becomes < (day16). Assisted: choosing the edge case, expected value from the rule (not copied from output) → cold re-check 12-18 |
