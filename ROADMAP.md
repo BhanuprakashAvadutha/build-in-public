@@ -14,10 +14,10 @@ Last updated: 2026-12-16 (Day 14)
 
 | # | Block | Target | Status | Planned dates (revised 2026-12-09) | Public artefact |
 |---|---|---|---|---|---|
-| 0 | Python for engineering | L3 | 🟡 8 of 14 topics at L2 | 16 Nov → **~22 Dec** | 4 CLIs → `mytools/` package + 3 tests + 1 deployed URL |
+| 0 | Python for engineering | L3 | 🟡 9 of 14 topics at L2 | 16 Nov → **~2 Jan** | 4 CLIs → `mytools/` package + 3 tests + 1 deployed URL |
 | P | Publishing (runs all along) | — | 🟡 repo live | ongoing | `build-in-public` repo, weekly posts |
-| 1 | Working software: Git, pytest, SQL, Docker, CI | L3 | 🟡 Git basics done (Aug) | ~23 Dec → ~5 Jan | tested, containerised repo, green CI badge |
-| 2 | LLM apps + tool calling | L3 | ⬜ (1 API call done) | ~6 Jan → ~26 Jan | **Project 1 live** |
+| 1 | Working software: Git, pytest, SQL, Docker, CI | L3 | 🟡 Git basics done (Aug) | ~3 Jan → ~16 Jan | tested, containerised repo, green CI badge |
+| 2 | LLM apps + tool calling | L3 | ⬜ (1 API call done) | ~17 Jan → ~6 Feb | **Project 1 live** |
 | 3 | ML literacy | L2 | 🟡 mostly covered (Aug) | after Block 2 | classifier + metric report |
 | 4 | Neural-net literacy | L1–2 | 🟡 partly (Aug) | after Block 3 | LoRA vs prompt comparison |
 | 5 | RAG | L3 | ⬜ | Feb | **Project 2 live** |
@@ -27,8 +27,8 @@ Last updated: 2026-12-16 (Day 14)
 | 9 | Production & observability | L3 | ⬜ | Apr | deployed + dashboards + runbook |
 | 10 | Interviews & market | L2–3 | ⬜ | from Mar | 60+ applications, mocks |
 
-Block 0 is about 3 weeks behind the original plan (it was meant to end 30 Nov), because Days 8–9 were relearned properly.
-Later dates move by up to 3 weeks unless we catch up. This is reviewed at the end of every block.
+Block 0 is about 5 weeks behind the original plan (it was meant to end 30 Nov). New target set 17 Dec: 2 Jan, at 6 study days a week.
+Later dates move by up to 5 weeks unless we catch up. This is reviewed at the end of every block.
 
 ---
 
@@ -41,7 +41,7 @@ Later dates move by up to 3 weeks unless we catch up. This is reviewed at the en
 | 3 | Functions, args/kwargs, scope, closures, decorators | L3 | 🟡 L2 | ✅ def, parameter vs argument, return vs print, None · ✅ defaults, keyword args, `*args`, `**kwargs` · ✅ scope (read outside / `=` makes local) · ✅ closures · ✅ decorators (`@timer`, wrapper vs decorator) · ⬜ L3 gate | day04, day04b |
 | 4 | Files, `pathlib`, `json`, `csv`, `datetime` | L3 | 🟡 L2 | ✅ open w/a/r, `with`, newline · ✅ json dump/load, load → update → save memory, first-run guard · ✅ csv writer/reader (values come back as str) · ✅ datetime.now + strftime, timestamped log · ✅ pathlib: relative vs absolute, `exists()`, `Path(__file__).parent`, `/` join, `mkdir` (folder) vs `write_text`/`read_text` (file), `glob`, `.name` · ⬜ L3 gate | day05, day05b, day10, day11 |
 | 5 | Exceptions, custom errors | L3 | 🟡 L2 | ✅ try/except, `as e`, matching types, edge tests · ✅ raise in the worker / catch in the caller · ✅ custom errors `class X(Exception)`, multiple except · ⬜ L3 gate | day06, day07, day12/settings.py |
-| 6 | Modules, packages, `venv`, pip, `pyproject.toml` | L3 | 🟡 L2 (half) | ✅ `import x` / `from x import a`, multi-file app · ✅ venv build/activate, pip install, freeze → requirements.txt, install -r · ✅ import from a folder, how `import` searches (`sys.path`, site-packages) · 🟡 `pyproject.toml` + `pip install -e .` (works: own package imported from another folder; PAUSED 12-16 at learner's request, return 12-18 for own build + teach-back) · ⬜ L3 gate | day08, day13 |
+| 6 | Modules, packages, `venv`, pip, `pyproject.toml` | L3 | 🟡 L2 (half) | ✅ `import x` / `from x import a`, multi-file app · ✅ venv build/activate, pip install, freeze → requirements.txt, install -r · ✅ import from a folder, how `import` searches (`sys.path`, site-packages) · ✅ `pyproject.toml` (3 fixed sections, you change only the values) + `pip install -e .` from the toml folder, import from any folder, code change = no reinstall vs ID-card change = reinstall, unique package names (own bhanu_testing → bhanubox, 2 install errors fixed) · ⬜ L3 gate | day08, day13 |
 | 7 | Config & secrets | L3 | 🟡 L2 | ✅ `os.environ` (a dict, always holds Windows settings) · ✅ `.get` default vs `[ ]` / raise for secrets · ✅ `.env` file + `load_dotenv` (own version built) · ✅ `.gitignore`, `git check-ignore`, `.env.example` · ✅ never print secrets · ⬜ L3 gate | day09, day12 |
 | 8 | Type hints, dataclasses, protocols | L2 | 🟡 | ✅ hints on inputs + return, `list[str]`, `dict[str, int]`, `int \| None` · ✅ `@dataclass`: fields, defaults, list of objects, what it catches (missing) and doesn't (wrong type) · 🟡 hint for a list of objects (`list[Message]`): cold re-check · ✅ protocols (L1: read) · ⬜ task: full hints on the package | day15 |
 | 9 | First pytest | L2 | ✅ L2 | ✅ `assert`, test functions, `test_` naming · ✅ running pytest (`-v`, one file / whole folder), reading a failure (real vs expected) · ✅ tests that really fail when the code breaks (normal, exact edge, empty, nothing matches) | day16 |
