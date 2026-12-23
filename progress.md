@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 12 done (relearn of Days 8–9 complete: httpx, pathlib, agent memory, os.environ/.env — all L2, see day10–12) · next: pyproject.toml / installable package
+Current: Block 0 · day 19 (2026-12-23): httpx relearned from zero in 9 small lessons (httpx_basics/), teach-back passed · next: httpx pagination, then caching
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: name drill #3 (cold) → 30-min mixed review → pyproject.toml
+Next session starts with: review (headers line cold, type hints for a list of objects, spend.py redo, comment_tool.py) → httpx pagination
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
@@ -34,7 +34,7 @@ Next session starts with: name drill #3 (cold) → 30-min mixed review → pypro
 | Config & secrets: `os.environ`, `.env`, `load_dotenv`, `.gitignore`, `.env.example` | L3 | RELEARN 2026-12-09 ✅ L2: 3 things (file on disk / dict in running program / copier), built own my_load_env (open+split+os.environ[k]=v), load → get_setting raises ConfigError → caller try/except (day12/settings.py), never print secrets, git check-ignore, .env.example. Teach-back slip: thinks os.environ is empty until load_dotenv (it always has Windows settings) |
 | Type hints, dataclasses | L2 | todo |
 | `re`, `collections`, `itertools`, `functools` | L2 | todo |
-| HTTP with `httpx`, JSON APIs, pagination, caching | L3 | `requests` taught · httpx.get, status codes 2xx/4xx/5xx, catch httpx.ConnectError ✅ L1–2 2026-12-01 · RELEARN 2026-12-08: 404/500 = normal reply vs ConnectError = no reply, r.text (str) vs r.json() (dict), check_site tool returns code/"down" (day10/check_site.py) ✅ L2 · query params ✅ L2 assisted 2026-12-21: get_titles(user_id) + 3 tests (day19). Re-check: loop over the full list, print vs return · headers, timeouts, pagination, caching todo |
+| HTTP with `httpx`, JSON APIs, pagination, caching | L3 | `requests` taught · httpx.get, status codes 2xx/4xx/5xx, catch httpx.ConnectError ✅ L1–2 2026-12-01 · 2026-12-23: 9 lessons from zero, tool get_email (not found / down / email) + 3 tests, headers assisted · RELEARN 2026-12-08: 404/500 = normal reply vs ConnectError = no reply, r.text (str) vs r.json() (dict), check_site tool returns code/"down" (day10/check_site.py) ✅ L2 · query params ✅ L2 assisted 2026-12-21: get_titles(user_id) + 3 tests (day19). Re-check: loop over the full list, print vs return · headers, timeouts, pagination, caching todo |
 | `logging` | L2 | ✅ L2 assisted 2026-12-18: levels, default WARNING, file output, configure-first rule, report() tool + 3 tests (day18). Re-check: expected value from the rule; log level vs returned word |
 | `asyncio` basics | L2 | todo |
 | Debugging: `pdb`, tracebacks | L3 | todo |

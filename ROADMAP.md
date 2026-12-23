@@ -6,7 +6,7 @@ It is updated at the end of every session. The rule: no topic is closed until ev
 **Levels:** L1 = can read code that uses it · L2 = can build with it, no tutorial open · L3 = can build from a blank file, fix a seeded bug, explain the trade-offs in 90 s, and name one failure mode · L4 = can design and teach it.
 **Status:** ✅ reached target · 🟡 started, below target · ⬜ not started
 
-Last updated: 2026-12-16 (Day 14)
+Last updated: 2026-12-23 (Day 19)
 
 ---
 
@@ -46,7 +46,7 @@ Later dates move by up to 5 weeks unless we catch up. This is reviewed at the en
 | 8 | Type hints, dataclasses, protocols | L2 | 🟡 | ✅ hints on inputs + return, `list[str]`, `dict[str, int]`, `int \| None` · ✅ `@dataclass`: fields, defaults, list of objects, what it catches (missing) and doesn't (wrong type) · 🟡 hint for a list of objects (`list[Message]`): cold re-check · ✅ protocols (L1: read) · ⬜ task: full hints on the package | day15 |
 | 9 | First pytest | L2 | ✅ L2 | ✅ `assert`, test functions, `test_` naming · ✅ running pytest (`-v`, one file / whole folder), reading a failure (real vs expected) · ✅ tests that really fail when the code breaks (normal, exact edge, empty, nothing matches) | day16 |
 | 10 | `logging` | L2 | ✅ L2 (assisted) | ✅ levels (debug/info/warning/error), default = WARNING · ✅ log to a file, `basicConfig` before the first log · ✅ tool file only logs, main script configures · ⬜ replace every `print()` (in the project) | day18 |
-| 11 | HTTP: `httpx`, JSON APIs, pagination, caching | L3 | 🟡 L2 (part) | ✅ `httpx.get`, status codes, 404/500 = reply vs ConnectError = no reply · ✅ `r.text` (str) vs `r.json()` (dict) · ✅ `check_site` tool · ✅ query params (assisted) · ⬜ headers · ⬜ timeouts · ⬜ pagination · ⬜ caching to a file | day08, day10, day19 |
+| 11 | HTTP: `httpx`, JSON APIs, pagination, caching | L3 | 🟡 L2 (part) | ✅ `httpx.get`, status codes, 404/500 = reply vs ConnectError = no reply · ✅ `r.text` (str) vs `r.json()` (dict) · ✅ `check_site` tool · ✅ query params · 🟡 headers (idea ✓, code assisted: cold redo) · ✅ timeouts (assisted) · ✅ own tool `get_email` with 3 tests (assisted) · ⬜ pagination · ⬜ caching to a file | day08, day10, day19, httpx_basics |
 | 12 | `re`, `collections`, `itertools`, `functools` | L2 | ⬜ | ⬜ regex: search/findall on log lines · ⬜ `Counter`, `defaultdict` · ⬜ itertools basics · ⬜ functools (`lru_cache`) · task: parse messy log lines | — |
 | 13 | `asyncio` basics | L2 | ⬜ | ⬜ `async def` / `await` · ⬜ `asyncio.gather` · ⬜ fetch 20 URLs at once and compare the timing | — |
 | 14 | Debugging: `pdb`, tracebacks | L3 | 🟡 (tracebacks used daily) | ✅ reading a traceback (last line, file:line) · ⬜ breakpoints / `pdb` · ⬜ fix 5 broken scripts | — |
