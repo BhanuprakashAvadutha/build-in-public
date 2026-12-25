@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 19 (2026-12-23): httpx relearned from zero in 9 small lessons (httpx_basics/), teach-back passed · pagination + caching done (assisted) · next: re + collections
+Current: Block 0 · day 21 (2026-12-25): regex on log lines + Counter (assisted), teach-back passed · next: defaultdict, itertools, lru_cache
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: review (headers line cold, type hints for a list of objects, spend.py redo, comment_tool.py) → re + collections
+Next session starts with: review (cached function from blank, type hints, one regex function) → defaultdict
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
