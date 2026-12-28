@@ -1,0 +1,8 @@
+10:01 INFO agent started
+10:02 INFO search took 350 ms
+10:03 ERROR payment took 900 ms
+??? broken line ???
+10:04 INFO email took 120 ms
+10:05 ERROR search took 410 ms
+10:06 ERROR payment took 700 ms
+10:07 INFO email took 80 ms

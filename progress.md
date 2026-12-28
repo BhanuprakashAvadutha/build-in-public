@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 21 (2026-12-25): regex on log lines + Counter (assisted), teach-back passed · next: defaultdict, itertools, lru_cache
+Current: Block 0 · day 23 (2026-12-28): asyncio (20 users at once) + log report done, both assisted · next: debugging (pdb), then the Block 0 project
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: review (cached function from blank, type hints, one regex function) → defaultdict
+Next session starts with: review (basket loop with hints, gather, cached function) → debugging: breakpoints
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
