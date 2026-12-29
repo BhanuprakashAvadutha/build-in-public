@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 23 (2026-12-28): asyncio (20 users at once) + log report done, both assisted · next: debugging (pdb), then the Block 0 project
+Current: Block 0 · day 24 (2026-12-29): debugging: print inside the loop, VS Code breakpoints, reading tracebacks, 4 broken scripts fixed · next: breakpoint()/pdb + script 5, then the Block 0 project
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: review (basket loop with hints, gather, cached function) → debugging: breakpoints
+Next session starts with: old topic zip + a short review (cached function) → debugging: script 5 and pdb
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |

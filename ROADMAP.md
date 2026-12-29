@@ -6,7 +6,7 @@ It is updated at the end of every session. The rule: no topic is closed until ev
 **Levels:** L1 = can read code that uses it · L2 = can build with it, no tutorial open · L3 = can build from a blank file, fix a seeded bug, explain the trade-offs in 90 s, and name one failure mode · L4 = can design and teach it.
 **Status:** ✅ reached target · 🟡 started, below target · ⬜ not started
 
-Last updated: 2026-12-28 (Day 23)
+Last updated: 2026-12-29 (Day 24)
 
 ---
 
@@ -49,7 +49,7 @@ Later dates move by up to 5 weeks unless we catch up. This is reviewed at the en
 | 11 | HTTP: `httpx`, JSON APIs, pagination, caching | L3 | 🟡 L2 (assisted) | ✅ `httpx.get`, status codes, 404/500 = reply vs ConnectError = no reply · ✅ `r.text` (str) vs `r.json()` (dict) · ✅ `check_site` tool · ✅ query params · 🟡 headers (idea ✓, code assisted: cold redo) · ✅ timeouts (assisted) · ✅ own tool `get_email` with 3 tests (assisted) · ✅ pagination: loop until an empty page (assisted) · ✅ caching to a file (assisted) · ⬜ cold redo: headers, pagination, caching · ⬜ L3 gate | day08, day10, day19, httpx_basics |
 | 12 | `re`, `collections`, `itertools`, `functools` | L2 | ✅ L2 (assisted) | ✅ regex: findall, search + group, `\d+` / `\w+`, None check, whole log (assisted) · ✅ `Counter` (assisted) · ✅ `defaultdict` · ✅ itertools (`chain`, `islice`) · ✅ functools (`lru_cache`) · ✅ task: log report (read, count errors, group times) | regrex_basics, log_report |
 | 13 | `asyncio` basics | L2 | ✅ L2 (assisted) | ✅ `async def` / `await` · ✅ `asyncio.gather`, jobs in a list + `gather(*jobs)` · ✅ 20 users at once with one shared `AsyncClient` · ⬜ cold redo in reviews | asyncio_basics |
-| 14 | Debugging: `pdb`, tracebacks | L3 | 🟡 (tracebacks used daily) | ✅ reading a traceback (last line, file:line) · ⬜ breakpoints / `pdb` · ⬜ fix 5 broken scripts | — |
+| 14 | Debugging: `pdb`, tracebacks | L3 | 🟡 | ✅ reading a traceback (last line, file:line) · ✅ breakpoints in VS Code · 🟡 fix 5 broken scripts (4 of 5) · ⬜ `breakpoint()` / `pdb` | debug_basics |
 
 **Block 0 project (after topic 14):** four small CLIs (CSV cleaner → JSON report → API client with cache → log analyser), the best two merged into package `mytools/` with `main.py`, README and 3 tests, and **one deployed live**.
 **Block 0 is done when:** I write a 150-line script from a blank file, explain every line, and it survives bad input. All 14 rows ✅.
