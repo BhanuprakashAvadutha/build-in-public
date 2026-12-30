@@ -1,7 +1,8 @@
 # LOG
 One line per day, newest first: `date · block · what I built · what broke · commit`
 
-- 2026-12-29 · Block 0 · debugging: breakpoints in VS Code, reading tracebacks, 4 broken scripts fixed + reviews: enumerate, basket loop, gather · broke: total = price throws the old value away; print() around a function that returns nothing → None; gather(jobs) without the star · (hash after commit)
+- 2026-12-30 · Block 0 · debugging finished: step over, step into, breakpoint() with p and c, 5th broken script + reviews: zip, cached function · broke: return inside the loop ends the function on turn 1; mixed up r + load with w + dump · (hash after commit)
+- 2026-12-29 · Block 0 · debugging: breakpoints in VS Code, reading tracebacks, 4 broken scripts fixed + reviews: enumerate, basket loop, gather · broke: total = price throws the old value away; print() around a function that returns nothing → None; gather(jobs) without the star · b7def08
 - 2026-12-28 · Block 0 · asyncio: gather, a list of jobs, 20 users at once with one client + log report tool (read, count errors, group times) · broke: no asyncio.run → total silence; range(20, 1) is empty; gather outside async with → client closed; basket inside the loop → only the last item · 7a62f05
 - 2026-12-26 · Block 0 · defaultdict, lru_cache, chain, islice + cached get_albums and get_amounts reviews · broke: typed the file name by hand instead of the variable; data = json.dump() → None; int() on the match box · 7a62f05
 - 2026-12-25 · Block 0 · regex on a whole log: get_all_tokens, get_failed_tools, count_failures with Counter + cached get_posts review · broke: searched the whole log instead of the line → the same number 4 times; ( ) around the time, not the tool name; Counter[...] instead of Counter(...); url and URL mixed up, so I opened the wrong thing · a6f3e33

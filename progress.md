@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 24 (2026-12-29): debugging: print inside the loop, VS Code breakpoints, reading tracebacks, 4 broken scripts fixed · next: breakpoint()/pdb + script 5, then the Block 0 project
+Current: Block 0 · day 25 (2026-12-30): debugging taught (5 broken scripts, breakpoints, step buttons, pdb), L2 assisted · next: the Block 0 project
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: old topic zip + a short review (cached function) → debugging: script 5 and pdb
+Next session starts with: enumerate + gather reviews, one slow red-dot exercise → Block 0 project, tool 1: CSV cleaner
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |
