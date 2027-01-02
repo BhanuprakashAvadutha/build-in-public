@@ -1,10 +1,10 @@
 # progress.md
 Learner: Bhanu · engineering-Python comfort ?/5 · 4–5 h/day × 6 days
 Blocks: 0 🟨 P 🟨 1 ⬜ 2 ⬜ 3 🟨 4 🟨 5 ⬜ 6 ⬜ 7 ⬜ 8 ⬜ 9 ⬜ 10 ⬜   (⬜ not started · 🟨 partly covered · ✅ gate passed)
-Current: Block 0 · day 25 (2026-12-30): debugging taught (5 broken scripts, breakpoints, step buttons, pdb), L2 assisted · next: the Block 0 project
+Current: Block 0 · day 26 (2027-01-02): project tool 1, CSV cleaner, works with 3 tests (assisted) · next: tool 2, JSON report
 Artefacts: https://github.com/BhanuprakashAvadutha/build-in-public
 Blocked on: —
-Next session starts with: enumerate + gather reviews, one slow red-dot exercise → Block 0 project, tool 1: CSV cleaner
+Next session starts with: old topic (string methods) + overdue reviews (cached function, basket loop) → project tool 2: JSON report
 
 ## Block status
 | Block | Status | Depth reached | Evidence | Artefact | Date |

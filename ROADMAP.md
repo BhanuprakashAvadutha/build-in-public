@@ -6,7 +6,7 @@ It is updated at the end of every session. The rule: no topic is closed until ev
 **Levels:** L1 = can read code that uses it · L2 = can build with it, no tutorial open · L3 = can build from a blank file, fix a seeded bug, explain the trade-offs in 90 s, and name one failure mode · L4 = can design and teach it.
 **Status:** ✅ reached target · 🟡 started, below target · ⬜ not started
 
-Last updated: 2026-12-30 (Day 25)
+Last updated: 2027-01-02 (Day 26)
 
 ---
 
@@ -49,9 +49,10 @@ Later dates move by up to 5 weeks unless we catch up. This is reviewed at the en
 | 11 | HTTP: `httpx`, JSON APIs, pagination, caching | L3 | 🟡 L2 (assisted) | ✅ `httpx.get`, status codes, 404/500 = reply vs ConnectError = no reply · ✅ `r.text` (str) vs `r.json()` (dict) · ✅ `check_site` tool · ✅ query params · 🟡 headers (idea ✓, code assisted: cold redo) · ✅ timeouts (assisted) · ✅ own tool `get_email` with 3 tests (assisted) · ✅ pagination: loop until an empty page (assisted) · ✅ caching to a file (assisted) · ⬜ cold redo: headers, pagination, caching · ⬜ L3 gate | day08, day10, day19, httpx_basics |
 | 12 | `re`, `collections`, `itertools`, `functools` | L2 | ✅ L2 (assisted) | ✅ regex: findall, search + group, `\d+` / `\w+`, None check, whole log (assisted) · ✅ `Counter` (assisted) · ✅ `defaultdict` · ✅ itertools (`chain`, `islice`) · ✅ functools (`lru_cache`) · ✅ task: log report (read, count errors, group times) | regrex_basics, log_report |
 | 13 | `asyncio` basics | L2 | ✅ L2 (assisted) | ✅ `async def` / `await` · ✅ `asyncio.gather`, jobs in a list + `gather(*jobs)` · ✅ 20 users at once with one shared `AsyncClient` · ⬜ cold redo in reviews | asyncio_basics |
-| 14 | Debugging: `pdb`, tracebacks | L3 | 🟡 L2 (assisted) | ✅ reading a traceback (last line, file:line) · ✅ breakpoints in VS Code · ✅ fix 5 broken scripts · ✅ `breakpoint()` / `pdb` (`p`, `c`) · 🟡 Continue / Step Over / Step Into: cold re-check 12-31 · ⬜ L3 gate | debug_basics |
+| 14 | Debugging: `pdb`, tracebacks | L3 | 🟡 L2 (assisted) | ✅ reading a traceback (last line, file:line) · ✅ breakpoints in VS Code · ✅ fix 5 broken scripts · ✅ `breakpoint()` / `pdb` (`p`, `c`) · ✅ Continue / Step Over / Step Into (re-checked 12-31) · ⬜ L3 gate | debug_basics |
 
 **Block 0 project (after topic 14):** four small CLIs (CSV cleaner → JSON report → API client with cache → log analyser), the best two merged into package `mytools/` with `main.py`, README and 3 tests, and **one deployed live**.
+Progress: ✅ 1 CSV cleaner + 3 tests (`csv_cleaner/`, 2027-01-02, some code given) · ⬜ 2 JSON report · ⬜ 3 API client with cache · ⬜ 4 log analyser · ⬜ `mytools/` · ⬜ deploy
 **Block 0 is done when:** I write a 150-line script from a blank file, explain every line, and it survives bad input. All 14 rows ✅.
 
 **Order from here:** 6 `pyproject.toml` → 8 type hints + dataclasses → 9 pytest → 10 logging → 11 httpx deeper → 12 re/collections → 13 asyncio → 14 pdb → project → L3 gate.

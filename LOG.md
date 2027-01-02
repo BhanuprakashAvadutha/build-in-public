@@ -1,7 +1,8 @@
 # LOG
 One line per day, newest first: `date · block · what I built · what broke · commit`
 
-- 2026-12-30 · Block 0 · debugging finished: step over, step into, breakpoint() with p and c, 5th broken script + reviews: zip, cached function · broke: return inside the loop ends the function on turn 1; mixed up r + load with w + dump · (hash after commit)
+- 2027-01-02 · Block 0 · project tool 1, CSV cleaner, finished (started 31 Dec): strips spaces, fixes capitals, rejects bad amounts, removes duplicates, saves clean.csv + 3 tests + reviews: enumerate, gather · broke: importing a file runs its loose code → if __name__ == "__main__"; one row is not a table: [[...]] not [...] · (hash)
+- 2026-12-30 · Block 0 · debugging finished: step over, step into, breakpoint() with p and c, 5th broken script + reviews: zip, cached function · broke: return inside the loop ends the function on turn 1; mixed up r + load with w + dump · 509f27c
 - 2026-12-29 · Block 0 · debugging: breakpoints in VS Code, reading tracebacks, 4 broken scripts fixed + reviews: enumerate, basket loop, gather · broke: total = price throws the old value away; print() around a function that returns nothing → None; gather(jobs) without the star · b7def08
 - 2026-12-28 · Block 0 · asyncio: gather, a list of jobs, 20 users at once with one client + log report tool (read, count errors, group times) · broke: no asyncio.run → total silence; range(20, 1) is empty; gather outside async with → client closed; basket inside the loop → only the last item · 7a62f05
 - 2026-12-26 · Block 0 · defaultdict, lru_cache, chain, islice + cached get_albums and get_amounts reviews · broke: typed the file name by hand instead of the variable; data = json.dump() → None; int() on the match box · 7a62f05
